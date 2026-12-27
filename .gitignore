@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+# 运行时数据(真源在本地,不进公开仓库)
+memory-notes/
+memory-index.json
+handoffs.jsonl
+tickets.jsonl
+pool.json
+*.bak-*
+.env
+*.env
+workbench/data/
+workbench/worker.config.json
+workbench/workbench.env

@@ -1,0 +1,42 @@
+[
+    {
+        "enabled": true,
+        "expires": "2027-01-31",
+        "model": "small-fast-model",
+        "priority": 1,
+        "provider": "example-provider-a",
+        "tier": 0
+    },
+    {
+        "enabled": true,
+        "expires": null,
+        "model": "small-fast-model",
+        "priority": 2,
+        "provider": "example-provider-b",
+        "tier": 0
+    },
+    {
+        "enabled": true,
+        "expires": "2027-03-31",
+        "model": "mid-balanced-model",
+        "priority": 1,
+        "provider": "example-provider-a",
+        "tier": 1
+    },
+    {
+        "enabled": true,
+        "expires": null,
+        "model": "large-max-model",
+        "priority": 1,
+        "provider": "example-provider-c",
+        "tier": 2
+    },
+    {
+        "enabled": false,
+        "expires": null,
+        "model": "retired-model",
+        "priority": 9,
+        "provider": "example-provider-d",
+        "tier": 1
+    }
+]
