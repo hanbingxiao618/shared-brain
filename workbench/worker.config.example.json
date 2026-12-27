@@ -1,0 +1,1 @@
+{"bridges":{"agent-a":{"base":"http://127.0.0.1:9331","type":"prompt"},"agent-b":{"base":"http://127.0.0.1:9332","type":"prompt"},"supervisor":{"base":"http://127.0.0.1:7709","model":"example-model","type":"openai"}},"token":"从工作台运维页复制的接单员令牌","url":"http://127.0.0.1:8090"}
