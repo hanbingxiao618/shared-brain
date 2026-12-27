@@ -1,5 +1,7 @@
 # Shared Brain 多 AI 协作工作台 + 共用大脑
 
+[English README](README.en.md) · 版本 0.1.0 · [CHANGELOG](CHANGELOG.md)
+
 给多 AI 协作场景用的轻量基础设施:**调度队列 + 记忆 + 工单**三件套。多个 AI 助手(或多个会话)共用一个任务队列、一份记忆、一本工单账本和一个模型池,靠文件落盘与主动轮询交接,不靠某个平台的私有记忆,本地也不开公网端口。
 
 纯 Python 标准库,零第三方依赖,零模型请求即可运行全部工具。数据真源是 Markdown 和 JSONL 纯文本,可读、可 diff、可进 Git。
