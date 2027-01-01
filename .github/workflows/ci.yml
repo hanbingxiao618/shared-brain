@@ -1,0 +1,47 @@
+name: CI
+
+"on":
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile check
+        run: python -m compileall -q memory.py tickets.py router.py lint.py token_board.py dead_todo_check.py
+      - name: Lint
+        run: |
+          cp pool.example.json pool.json
+          python lint.py
+      - name: Memory smoke test
+        env:
+          MEMORY_DIR: /tmp/shared-brain-memory
+        run: |
+          python memory.py note ci-smoke fact 1 "ci smoke note"
+          python memory.py search smoke
+          python memory.py briefing
+      - name: Tickets smoke test
+        env:
+          TICKETS_FILE: /tmp/shared-brain-tickets.jsonl
+        run: |
+          python tickets.py create CI-1 "ci smoke" --assignee ci-executor
+          python tickets.py claim CI-1 ci-executor
+          python tickets.py submit CI-1 "ci evidence"
+          python tickets.py verify CI-1 ci-reviewer
+          python tickets.py board
+      - name: Token board selftest
+        run: python token_board.py --selftest
+      - name: Dead todo check
+        run: |
+          mkdir -p /tmp/shared-brain-cron
+          python dead_todo_check.py /tmp/shared-brain-cron
