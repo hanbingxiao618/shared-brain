@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340">
+<style>.b{fill:#161b22;stroke:#30363d;rx:10}.h{fill:#e6edf3;font:bold 16px sans-serif}.s{fill:#8b949e;font:13px sans-serif}.a{stroke:#58a6ff;stroke-width:2;fill:none;marker-end:url(#m)}</style>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6" fill="#58a6ff"/></marker></defs>
+<rect width="980" height="340" fill="#0d1117"/>
+<rect x="30" y="120" width="200" height="100" rx="10" class="b"/><text x="50" y="155" class="h">You / phone</text><text x="50" y="180" class="s">dispatch tasks</text><text x="50" y="200" class="s">approve risky actions</text>
+<rect x="320" y="40" width="300" height="260" rx="10" class="b"/><text x="345" y="75" class="h">Server: workbench/</text><text x="345" y="105" class="s">task queue + fleet view</text><text x="345" y="130" class="s">memory.py · tickets.py</text><text x="345" y="155" class="s">router.py · lint.py</text><text x="345" y="180" class="s">token_board.py</text><text x="345" y="205" class="s">dead_todo_check.py</text><text x="345" y="240" class="s">Markdown + JSONL truth</text><text x="345" y="265" class="s">zero model requests</text>
+<rect x="710" y="40" width="240" height="110" rx="10" class="b"/><text x="735" y="75" class="h">Local AI A</text><text x="735" y="100" class="s">worker.mjs polls out</text><text x="735" y="122" class="s">no public ports</text>
+<rect x="710" y="190" width="240" height="110" rx="10" class="b"/><text x="735" y="225" class="h">Local AI B</text><text x="735" y="250" class="s">independent verifier</text><text x="735" y="272" class="s">owns disjoint files</text>
+<path d="M230,170 L315,170" class="a"/><path d="M620,95 L705,95" class="a"/><path d="M620,245 L705,245" class="a"/>
+</svg>

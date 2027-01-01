@@ -20,7 +20,7 @@ def report(status, name, evidence, fix=""):
     if status == "FAIL" and fix:
         print(f"  修: {fix}")
 
-for f in ("memory.py", "tickets.py", "router.py", "pool.example.json", "README.md", "LICENSE"):
+for f in ("memory.py", "tickets.py", "router.py", "token_board.py", "dead_todo_check.py", "pool.example.json", "README.md", "README.en.md", "LICENSE"):
     report("PASS" if (HERE / f).exists() else "FAIL", f"file-{f}",
            "存在" if (HERE / f).exists() else "缺失", fix=f"补齐 {f} 后重跑 lint.py")
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="462" viewBox="0 0 980 462">
+<style>.c{fill:#7ee787;font:14px ui-monospace,Menlo,monospace}.o{fill:#c9d1d9;font:14px ui-monospace,Menlo,monospace}.t{fill:#8b949e;font:13px sans-serif}</style>
+<rect width="980" height="462" rx="10" fill="#0d1117"/>
+<circle cx="24" cy="22" r="6" fill="#f85149"/><circle cx="46" cy="22" r="6" fill="#d29922"/><circle cx="68" cy="22" r="6" fill="#3fb950"/>
+<text x="92" y="27" class="t">shared-brain — real smoke run (isolated temp dirs)</text>
+<text x="24" y="64" class="c">$ python3 memory.py note demo decision 0 Markdown as source of truth --source readme</text>
+<text x="24" y="86" class="o">{&quot;slug&quot;: &quot;demo&quot;, &quot;kind&quot;: &quot;decision&quot;, &quot;tier&quot;: 0, &quot;status&quot;: &quot;active&quot;, &quot;source&quot;: &quot;readme&quot;, &quot;redacted&quot;: 0, &quot;supers</text>
+<text x="24" y="108" class="c">$ python3 memory.py search Markdown</text>
+<text x="24" y="130" class="o">{&quot;slug&quot;: &quot;demo&quot;, &quot;kind&quot;: &quot;decision&quot;, &quot;tier&quot;: 0, &quot;status&quot;: &quot;active&quot;} Markdown as source of truth</text>
+<text x="24" y="152" class="o">命中 1 条</text>
+<text x="24" y="174" class="c">$ python3 tickets.py create t1 demo task --assignee agent-a --budget-tokens 100000 --swarm g1 --owns src/a.py </text>
+<text x="24" y="196" class="o">{&quot;id&quot;: &quot;t1&quot;, &quot;event&quot;: &quot;create&quot;, &quot;title&quot;: &quot;demo task&quot;, &quot;status&quot;: &quot;todo&quot;, &quot;capability&quot;: null, &quot;quote&quot;: null, &quot;as</text>
+<text x="24" y="218" class="c">$ python3 tickets.py claim t1 agent-a</text>
+<text x="24" y="240" class="o">{&quot;id&quot;: &quot;t1&quot;, &quot;event&quot;: &quot;claim&quot;, &quot;status&quot;: &quot;doing&quot;, &quot;assignee&quot;: &quot;agent-a&quot;, &quot;ts&quot;: &quot;2027-01-01T09:35:56+0000&quot;}</text>
+<text x="24" y="262" class="c">$ python3 tickets.py submit t1 agent-a smoke passed</text>
+<text x="24" y="284" class="o">{&quot;id&quot;: &quot;t1&quot;, &quot;event&quot;: &quot;submit&quot;, &quot;status&quot;: &quot;review&quot;, &quot;evidence&quot;: &quot;smoke passed&quot;, &quot;ts&quot;: &quot;2027-01-01T09:35:56+000</text>
+<text x="24" y="306" class="c">$ python3 tickets.py verify t1 agent-b</text>
+<text x="24" y="328" class="o">{&quot;id&quot;: &quot;t1&quot;, &quot;event&quot;: &quot;verify&quot;, &quot;status&quot;: &quot;done&quot;, &quot;verifier&quot;: &quot;agent-b&quot;, &quot;ts&quot;: &quot;2027-01-01T09:35:56+0000&quot;}</text>
+<text x="24" y="350" class="c">$ python3 lint.py</text>
+<text x="24" y="372" class="o">PASS file-memory.py: 存在</text>
+<text x="24" y="394" class="o">PASS file-tickets.py: 存在</text>
+<text x="24" y="416" class="o">PASS file-router.py: 存在</text>
+<text x="24" y="438" class="o">PASS file-token_board.py: 存在</text>
+<text x="24" y="460" class="o">...</text></svg>
