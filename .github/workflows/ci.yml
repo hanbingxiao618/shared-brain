@@ -7,7 +7,7 @@ name: CI
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     strategy:
       fail-fast: false
       matrix:
@@ -33,10 +33,11 @@ jobs:
       - name: Tickets smoke test
         env:
           TICKETS_FILE: /tmp/shared-brain-tickets.jsonl
+          BOARD_FILE: /tmp/shared-brain-board.jsonl
         run: |
           python tickets.py create CI-1 "ci smoke" --assignee ci-executor
           python tickets.py claim CI-1 ci-executor
-          python tickets.py submit CI-1 "ci evidence"
+          python tickets.py submit CI-1 ci-executor "ci evidence"
           python tickets.py verify CI-1 ci-reviewer
           python tickets.py board
       - name: Token board selftest
